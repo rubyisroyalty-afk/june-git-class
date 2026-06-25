@@ -1,0 +1,15 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+h1{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: ceinter;
+    align-items: center;
+    background-color: pink;
+    color: rebeccapurple;
+
+}
